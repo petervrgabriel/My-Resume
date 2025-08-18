@@ -1,1 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peter Vincent R. Gabriel | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Peter Vincent R. Gabriel</h1>
+            <p>Blk 47 Lot 14 Saint Anne Street, Dela Costa Homes 5,<br>
+               Phase 1, Brgy. Burgos, Rodriguez, Rizal</p>
+            <p>Mobile: 0905-5111-388 / 0928-3408807</p>
+            <p>Email: <a href="mailto:peter.v.r.gabriel@gmail.com">peter.v.r.gabriel@gmail.com</a></p>
+        </header>
+
+        <section>
+            <h2>Objectives</h2>
+            <ul>
+                <li>To be a part of a company/organization that has a mission to establish quality of service through qualified employees.</li>
+                <li>To enhance my knowledge and skills and obtain experience to become an effective and efficient worker.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Educational Background</h2>
+            <ul>
+                <li><strong>Tertiary:</strong> Bachelor in Office Administration Major in Medical Transcription<br>
+                Polytechnic University of the Philippines, Sta. Mesa, Manila (2008–2012)</li>
+
+                <li><strong>Secondary:</strong> The Pleasant Mount School, Mayamot, Antipolo City (2004–2008)</li>
+
+                <li><strong>Elementary:</strong> The Pleasant Mount School, Mayamot, Antipolo City (1998–2004)</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Personal Information</h2>
+            <ul>
+                <li><strong>Date of Birth:</strong> March 22, 1991</li>
+                <li><strong>Place of Birth:</strong> San Juan City, Metro Manila</li>
+                <li><strong>Age:</strong> 34 years old</li>
+                <li><strong>Gender:</strong> Male</li>
+                <li><strong>Civil Status:</strong> Married</li>
+                <li><strong>Nationality:</strong> Filipino</li>
+                <li><strong>Religion:</strong> Roman Catholic</li>
+                <li><strong>Father’s Name:</strong> Allan M. Gabriel</li>
+                <li><strong>Mother’s Name:</strong> Myrna R. Gabriel</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <ul>
+                <li>Goal Oriented</li>
+                <li>Promotes Positive Environment</li>
+                <li>Capable to Work Under Pressure</li>
+                <li>Minimal Supervision Required</li>
+                <li>Good in Written and Verbal Communication</li>
+                <li>Team Oriented</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Job Experience</h2>
+
+            <div class="job">
+                <h3>Global Executive Support Analyst — Accenture Inc.</h3>
+                <p><em>Nov 6, 2023 – Present | Robinsons Cybergate 2, Mandaluyong City</em></p>
+                <ul>
+                    <li>Support executives with global, complex responsibilities.</li>
+                    <li>Manage calendars, travel, and logistics.</li>
+                    <li>Complete admin tasks: forms, invoices, contact lists, event support.</li>
+                    <li>Submit time reports and account reconciliations monthly.</li>
+                </ul>
+                <strong>Accomplishments:</strong>
+                <ul>
+                    <li>120+ closed FCRs/month with no escalations.</li>
+                    <li>Transformed dissatisfied director into a satisfied stakeholder.</li>
+                    <li>Handled complex personalities with no negative feedback.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <h3>Team Leader — Accenture Inc.</h3>
+                <p><em>Dec 1, 2018 – Nov 5, 2023 | Gateway Tower II, Cubao, QC</em></p>
+                <ul>
+                    <li>Met client/project targets and managed team performance.</li>
+                    <li>Provided deep analysis, feedback, and risk mitigation.</li>
+                    <li>Supported team growth, identified attrition risks, and client ideas.</li>
+                </ul>
+                <strong>Accomplishment:</strong>
+                <ul>
+                    <li>FY21: <15% attrition; Commended by Managing Director Sumit Sapra.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <h3>Data Analyst (Provider Data Services Analyst) — Accenture Inc.</h3>
+                <p><em>June 3, 2013 – Nov 30, 2018 | Eastwood City, Libis, QC</em></p>
+                <ul>
+                    <li>Delivered client reports, protected sensitive data, supported inquiries.</li>
+                </ul>
+                <strong>Accomplishments:</strong>
+                <ul>
+                    <li>FY14 EWM Tin Search Macro – 4 FTE takeout.</li>
+                    <li>FY14 Agila Awards Q1 & Q4 + Stellar Award.</li>
+                    <li>FY15 Agila Award Q1.</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <h3>Data Analyst (Implementation Consultant) — Accenture Inc.</h3>
+                <p><em>Aug 13, 2012 – June 1, 2013 | Eastwood City, Libis, QC</em></p>
+                <ul>
+                    <li>Created benefit summaries and client-specific plans.</li>
+                </ul>
+                <strong>Accomplishment:</strong>
+                <ul>
+                    <li>Consistent performer, no negative performance review history.</li>
+                </ul>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2025 Peter Vincent R. Gabriel. All Rights Reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
+
 
